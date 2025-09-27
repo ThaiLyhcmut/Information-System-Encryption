@@ -1,0 +1,9 @@
+version: 1.3.6
+files:
+  - url: Remix-IDE-1.3.6.AppImage
+    sha512: Nc0QnGC476ZwNIPZPeqXU/DEXjnGAI7KWbLxPOgYGps2/WUPBU5D3dKho/CDpKi2ciaAQR+GMmhE8IFWhq5iKg==
+    size: 106608981
+    blockMapSize: 113001
+path: Remix-IDE-1.3.6.AppImage
+sha512: Nc0QnGC476ZwNIPZPeqXU/DEXjnGAI7KWbLxPOgYGps2/WUPBU5D3dKho/CDpKi2ciaAQR+GMmhE8IFWhq5iKg==
+releaseDate: '2022-11-25T09:36:44.978Z'
